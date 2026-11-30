@@ -28,6 +28,8 @@
     box-shadow: 0 10px 30px rgba(0,0,0,.45); border: 1px solid #21262d; }
   .meme figcaption { font-size: .75rem; color: #6e7681; margin-top: .6rem; letter-spacing: .04em; }
   footer { margin-top: 3rem; font-size: .75rem; color: #484f58; }
+  .gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: .6rem 0 1.4rem; }
+  .gal img { width: 100%; border-radius: 12px; display: block; border: 1px solid #21262d; background: #161b22; }
 </style>
 </head>
 <body>
@@ -53,7 +55,13 @@
     <li>Self-hosted services, DNS and reverse proxies</li>
   </ul>
 
-  <h2>Links</h2>
+    <h2>Meme Wall</h2>
+  <div class="gal">
+    <img src="g1.jpg" alt="meme">
+    <img src="g2.jpg" alt="meme">
+  </div>
+
+<h2>Links</h2>
   <p><a href="https://github.com/kouge66666">GitHub</a> &nbsp;&middot;&nbsp; <a href="mailto:zhaojixiang686@gmail.com">Email</a></p>
 
   <footer>kouge66666.github.io</footer>
